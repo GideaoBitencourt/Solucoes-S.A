@@ -6,6 +6,8 @@
 
 > **Instituição:** SENAI CIMATEC – Ford Enter Inteligência Artificial (Salvador, 2026)
 
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GideaoBitencourt/Solucoes-S.A/blob/main/Assistente_Inteligente_Solucoes_SA.ipynb)
+
 Protótipo de assistente para atendimento de dúvidas internas sobre procedimentos corporativos, desenvolvido no **Google Colab** com a **API do Gemini**. O sistema recebe perguntas, consulta uma base de conhecimento, gera respostas fundamentadas com IA, registra todos os atendimentos e aciona a equipe humana quando não há informação confiável.
 
 >A base de conhecimento usa dados **fictícios** da "Empresa Soluções S.A.".
